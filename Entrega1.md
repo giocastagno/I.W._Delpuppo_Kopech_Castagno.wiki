@@ -1,14 +1,11 @@
-**Justificación del Proyecto** 
+**Justificación del Proyecto**
 Este proyecto será un sitio orientado al turismo. En el mismo los usuarios de la provincia de Santa Fe podrán compartir sus itinerarios de viaje referidos a sus experiencias. Estos itinerarios tendrán la información de alojamientos, sitios de interés, transportes y demás recomendaciones. Asimismo, se podrán hacer comentarios o preguntas en las publicaciones, y arrojar un puntaje en caso de conocer o seguir el itinerario.
 Esperamos que los usuarios en base a experiencias de otras personas puedan elegir las mejores alternativas de viaje sin tener que dirigirse a agencias u otras entidades de viaje.
 
 Ventajas
 • No hay otros sitios que hagan hincapié en itinerarios de viajes.
-
 • Los usuarios no tendrían que dirigirse a agencias o entidades de viajes.
-
 • Se puede lograr una mejor alternativa de viaje en base a las críticas de otros usuarios.
-
 • Cada usuario puede comentar sus experiencias no solo positivas, sino también negativas.
 
 Desventajas
