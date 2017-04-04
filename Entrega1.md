@@ -4,8 +4,7 @@ Esperamos que los usuarios en base a experiencias de otras personas puedan elegi
 
 Ventajas
 
-• No hay otros sitios que hagan hincapié en itinerarios de viajes.
-
+  • No hay otros sitios que hagan hincapié en itinerarios de viajes.
 • Los usuarios no tendrían que dirigirse a agencias o entidades de viajes.
 • Se puede lograr una mejor alternativa de viaje en base a las críticas de otros usuarios.
 • Cada usuario puede comentar sus experiencias no solo positivas, sino también negativas.
