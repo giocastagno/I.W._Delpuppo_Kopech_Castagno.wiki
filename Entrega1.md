@@ -3,12 +3,14 @@ Este proyecto será un sitio orientado al turismo. En el mismo los usuarios de l
 Esperamos que los usuarios en base a experiencias de otras personas puedan elegir las mejores alternativas de viaje sin tener que dirigirse a agencias u otras entidades de viaje.
 
 Ventajas
+
 • No hay otros sitios que hagan hincapié en itinerarios de viajes.
 • Los usuarios no tendrían que dirigirse a agencias o entidades de viajes.
 • Se puede lograr una mejor alternativa de viaje en base a las críticas de otros usuarios.
 • Cada usuario puede comentar sus experiencias no solo positivas, sino también negativas.
 
 Desventajas
+
 • Se necesitará una computadora para acceder a la página.
 • Hay que administrar y mantener la página.
 • Existen otros sitios que, si bien no hacen exactamente lo mismo, generan competencia.
