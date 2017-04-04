@@ -10,9 +10,9 @@ Ventajas
 
 Desventajas
 
-• Se necesitará una computadora para acceder a la página.
-• Hay que administrar y mantener la página.
-• Existen otros sitios que, si bien no hacen exactamente lo mismo, generan competencia.
+* Se necesitará una computadora para acceder a la página.
+* Hay que administrar y mantener la página.
+* Existen otros sitios que, si bien no hacen exactamente lo mismo, generan competencia.
 
 **Análisis competitivo**
 En este rubro existe mucha competencia debido a que la sociedad disfruta del turismo. Esto hace que varios emprendedores o empresarios se interesen por el mismo.
