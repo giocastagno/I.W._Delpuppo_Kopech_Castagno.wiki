@@ -70,36 +70,36 @@ Clases de usuarios
      - Personas de otros sitios interesadas en nuestro proyecto.
 
 Perfiles de usuarios
-• Luciana Torreano. Edad: 30 años. Ingeniera en Informática. Accede a la página a publicar sus experiencias de viajes a través de su computadora portátil. Hobbies: leer, viajar y mirar series de televisión.
-• Marcos Yossen. Edad: 54 años. Profesor de Historia. Accede a la página en busca de itinerarios de interés para sus futuros viajes a través de su computadora de escritorio. Hobbies: conocer lugares con gran valor histórico, caminar.
-• Martín Tarameli.  Edad: 26 años. Desarrollador Web. Accede a la página en busca de nuevas ideas a través de su computadora portátil. Hobbies: jugar WoW.
+* Luciana Torreano. Edad: 30 años. Ingeniera en Informática. Accede a la página a publicar sus experiencias de viajes a través de su computadora portátil. Hobbies: leer, viajar y mirar series de televisión.
+* Marcos Yossen. Edad: 54 años. Profesor de Historia. Accede a la página en busca de itinerarios de interés para sus futuros viajes a través de su computadora de escritorio. Hobbies: conocer lugares con gran valor histórico, caminar.
+* Martín Tarameli.  Edad: 26 años. Desarrollador Web. Accede a la página en busca de nuevas ideas a través de su computadora portátil. Hobbies: jugar WoW.
 
 **Escenarios de uso** 
-• Registrarse en el sitio: aquellos usuarios que deseen acceder para publicar algún itinerario en el sitio deberán estar registrados en el mismo. Pasos para realizarlo: 
-1- Acceder a la página.
-2- Hacer clic en el botón registrar.
-3- Completar los siguientes datos: usuario, contraseña y email.
-4- Acceder al email para confirmar el registro.
-5- Acceder al link enviado al email.
-6- Al entrar al link los datos quedan confirmados. 
+* Registrarse en el sitio: aquellos usuarios que deseen acceder para publicar algún itinerario en el sitio deberán estar registrados en el mismo. Pasos para realizarlo: 
+1. Acceder a la página.
+1. Hacer clic en el botón registrar.
+1. Completar los siguientes datos: usuario, contraseña y email.
+1. Acceder al email para confirmar el registro.
+1. Acceder al link enviado al email.
+1. Al entrar al link los datos quedan confirmados. 
 
-• Publicar un itinerario: escenario utilizado por los usuarios que desean compartir sus experiencias de viaje. Pasos para realizarlo:
-1- Acceder a la página
-2- Registrarse o ingresar según corresponda.
-3- Acceder a la opción publicar itinerario.
-4- Completar el título del viaje.
-5- Completar el día a día correspondiente al itinerario y adjuntar imágenes si desea.
-6- Escribir un resumen y opiniones personales del viaje.
-7- Hacer clic en la opción publicar.
+* Publicar un itinerario: escenario utilizado por los usuarios que desean compartir sus experiencias de viaje. Pasos para realizarlo:
+1. Acceder a la página
+1. Registrarse o ingresar según corresponda.
+1. Acceder a la opción publicar itinerario.
+1. Completar el título del viaje.
+1. Completar el día a día correspondiente al itinerario y adjuntar imágenes si desea.
+1. Escribir un resumen y opiniones personales del viaje.
+1. Hacer clic en la opción publicar.
 
-• Calificar un itinerario: los usuarios que quieran compartir sus opiniones acerca de un itinerario que siguieron como guía de viaje podrán calificarlo. Pasos para realizarlo: 
-1- Acceder a la página
-2- Registrarse o ingresar según corresponda.
-3- Comenzar a navegar por la página en busca del itinerario que se desea calificar.
-4- Acceder al itinerario.
-5- Hacer clic sobre la opción calificar.
-6- Seleccionar el nivel de calificación y si se desea realizar un breve comentario.
-7- Hacer clic en publicar calificación.
+* Calificar un itinerario: los usuarios que quieran compartir sus opiniones acerca de un itinerario que siguieron como guía de viaje podrán calificarlo. Pasos para realizarlo: 
+1. Acceder a la página
+1. Registrarse o ingresar según corresponda.
+1. Comenzar a navegar por la página en busca del itinerario que se desea calificar.
+1. Acceder al itinerario.
+1. Hacer clic sobre la opción calificar.
+1. Seleccionar el nivel de calificación y si se desea realizar un breve comentario.
+1. Hacer clic en publicar calificación.
 
 **Registro de nombre del proyecto**
 Trabajaremos con la opción presentada por los profesores.
