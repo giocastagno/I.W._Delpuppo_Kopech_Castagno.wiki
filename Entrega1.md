@@ -110,9 +110,10 @@ Perfiles de usuarios
 Trabajaremos con la opción presentada por los profesores.
 
 **Derechos de copia/Licenciamiento/Contrato Cliente-Desarrolladores**
-La licencia a utilizar será una de las provistas por Creative Commons, ya que permite modificar  características deseadas según nuestras necesidades. El nombre de la licencia será 
+La licencia de contenido a utilizar será una de las provistas por Creative Commons, ya que permite modificar  características deseadas según nuestras necesidades. El nombre de la licencia será 
 Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0). Lo cual significa:
 - Attribution: debe referenciarse al autor original en otras obras en caso de ser compartida.
 - Non-commercial: obliga a que la obra no se utilice con fines comerciales.
 - No-derivatives: no permite que se modifique el material.
 En cuanto a los derechos del software debemos mencionar que los dueños seremos nosotros los desarrolladores. Si bien el contenido publicado en la página provendrá mayoritariamente de los usuarios, los derechos respecto a ese contenido serán nuestros. Por lo tanto podremos disponer y administrar todas las publicaciones.
+Con respecto a la licencia de código, usaremos la licencia MIT de código abierto la cual otorga permisos para usar, copiar, modificar, fusionar, publicar, sublicenciar, distribuir y vender copias del software.
