@@ -19,7 +19,7 @@ En este rubro existe mucha competencia debido a que la sociedad disfruta del tur
 Como competencia directa online podemos mencionar sitios como tripadvisor.com, viajeros.com, lavueltaalmundo.net, entre otros. 
 Sin embargo, se pueden buscar buenas experiencias fuera de internet, donde nos encontramos con todas las agencias de turismo de la provincia, como así también consultar revistas turísticas y publicidades. Otra alternativa offline, y una de las más relevantes es el diálogo directo entre las personas.
 
-• Foros Online
+• Foros Online (tripadvisor.com, viajeros.com, lavueltaalmundo.net)
 Ventajas nuestras respecto a foros online
 - No cuentan con un diseño que permita visualizar de manera más específica los itinerarios.
 - No se centran en la provincia de Santa Fe, por lo tanto la cultura y los gustos son más variados.
@@ -28,6 +28,15 @@ Desventajas nuestras respecto a foros online
 - Estos foros poseen más reconocimiento en el mercado que nosotros.
 - Poseen mayor experiencia en el desarrollo web.
 - Está pensado para personas residentes de la provincia de Santa Fe, si otra persona ajena a la misma desea acceder, no podrá hacerlo.
+
+1. tripadvisor.com
+Es un sitio web internacional que proporciona reseñas de contenido relacionado con viajes. La mayor parte del contenido es generado por los usuarios. Su forma de financiamiento es la publicidad. Existe desde el año 2000 y por lo tanto posee experiencia en el tema.
+
+1. viajeros.com
+Es un foro centrado en Iberoamérica, pero que también posee reseñas de otras partes del mundo. Tiene una sección interesante donde se muestran los destinos más consultados. Agrega la posibilidad de añadir a otros viajeros como amigos. A diferencia de TripAdvisor, viajeros.com es una comunidad de habla hispana.
+
+1. lavueltaalmundo.net
+Es un sitio compuesto por escritores, viajeros, expertos en Marketing y fundadores de la ONG BPM. En este sitio también se comparten experiencias de viaje, pero está más centrada en venta de libros sobre proyectos para financiar viajes, sobre todo basados en experiencias personales.
 
 • Agencias de Turismo
 Ventajas nuestras respecto a agencias de turismo
