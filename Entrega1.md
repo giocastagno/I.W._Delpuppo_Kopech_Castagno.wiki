@@ -61,10 +61,8 @@ Desventajas nuestras respecto al diálogo directo
 
 **Identificación de usuarios**
 Clases de usuarios
-• Usuarios registrados
      - Personas que acceden a comentar sus experiencias de viajes.
      - Personas que acceden a calificar viajes.
-• Usuarios anónimos
      - Personas interesadas en viajar, pero que no publican ni califican.
      - Agencias de viajes interesadas en armar mejores alternativas de tours.
      - Personas de otros sitios interesadas en nuestro proyecto.
@@ -75,13 +73,11 @@ Perfiles de usuarios
 * Martín Tarameli.  Edad: 26 años. Desarrollador Web. Accede a la página en busca de nuevas ideas a través de su computadora portátil. Hobbies: jugar WoW.
 
 **Escenarios de uso** 
-* Registrarse en el sitio: aquellos usuarios que deseen acceder para publicar algún itinerario en el sitio deberán estar registrados en el mismo. Pasos para realizarlo: 
+* Realizar una búsqueda por destino: aquellos usuarios que desean consultar algún destino que le interese. Pasos para realizarlo: 
 1. Acceder a la página.
-1. Hacer clic en el botón registrar.
-1. Completar los siguientes datos: usuario, contraseña y email.
-1. Acceder al email para confirmar el registro.
-1. Acceder al link enviado al email.
-1. Al entrar al link los datos quedan confirmados. 
+1. Registrarse o ingresar según corresponda.
+1. Completar el campo de búsqueda por destino.
+1. Hacer clic sobre el itinerario de su interés. 
 
 * Publicar un itinerario: escenario utilizado por los usuarios que desean compartir sus experiencias de viaje. Pasos para realizarlo:
 1. Acceder a la página
