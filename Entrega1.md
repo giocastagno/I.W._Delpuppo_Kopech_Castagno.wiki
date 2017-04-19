@@ -38,36 +38,35 @@ Es un foro centrado en Iberoamérica, pero que también posee reseñas de otras 
 1. lavueltaalmundo.net
 Es un sitio compuesto por escritores, viajeros, expertos en Marketing y fundadores de la ONG BPM. En este sitio también se comparten experiencias de viaje, pero está más centrada en venta de libros sobre proyectos para financiar viajes, sobre todo basados en experiencias personales.
 
-*Agencias de Turismo
-
-Ventajas nuestras respecto a agencias de turismo
+Agencias de Turismo
+* Ventajas nuestras respecto a agencias de turismo
     - Los usuarios son imparciales al opinar sobre viajes, mientras que las agencias de turismo solo intentar comerciar.
     - El usuario no necesita moverse de su casa para conseguir un buen itinerario.
     - Las agencias de turismo usualmente ofrecen packs a los clientes sin dejar demasiada libertad de elección.
-Desventajas nuestras respecto a agencias de turismo
+* Desventajas nuestras respecto a agencias de turismo
     - Las agencias otorgan cierto grado de respaldo ante fallas en el viaje.
     - La contratación de un viaje deberá hacerse solo con la agencia de viaje, mientras que la página web solo provee ideas, pero es posible que la contratación deba realizarse en varios pasos (transporte, tours, hoteles, etc.).
     - Muchas de las agencias cuentan con un guía turístico.
 
 Revistas
-Ventajas nuestras respecto a revistas
-- Las revistas usualmente tienen un costo, a diferencia de nuestro sitio, que es gratuito.
-- Normalmente éstas no ofrecen un itinerario completo, sino ideas sobre lugares turísticos.
-- Las posibilidades de contactar gente con experiencia en estos lugares son mínimas. 
-Desventajas nuestras respecto a revistas
-- Las revistas conocidas tienen un nivel de prestigio que nosotros no poseemos.
-- Para aquellas personas que no son amigas de la tecnología una revista siempre será la mejor opción.
-- Es sencillo llevar la revista al viaje para tenerla como guía, mientras que llevar una computadora portátil para poder acceder al sitio se torna complicado y peligroso.
+* Ventajas nuestras respecto a revistas
+    - Las revistas usualmente tienen un costo, a diferencia de nuestro sitio, que es gratuito.
+    - Normalmente éstas no ofrecen un itinerario completo, sino ideas sobre lugares turísticos.
+    - Las posibilidades de contactar gente con experiencia en estos lugares son mínimas. 
+* Desventajas nuestras respecto a revistas
+    - Las revistas conocidas tienen un nivel de prestigio que nosotros no poseemos.
+    - Para aquellas personas que no son amigas de la tecnología una revista siempre será la mejor opción.
+    - Es sencillo llevar la revista al viaje para tenerla como guía, mientras que llevar una computadora portátil para poder acceder al sitio se torna complicado y peligroso.
 
 Diálogo entre personas
-Ventajas nuestras respecto al diálogo directo
-- No siempre es fácil encontrar un conocido que haya visitado los mismos lugares que uno desea visitar. En el sitio web basta con buscar el lugar a visitar y mirar las experiencias.
-- Si la persona que viajó no posee fotos en el momento, deja todo a la imaginación del interesado y muchas veces esto es contraproducente porque al conocer realmente el lugar se pueden llevar varias sorpresas. Mientras que en el Sitio Web las imágenes estarán incluidas en los itinerarios.
-- El diálogo acompañado con gestos y expresiones normalmente es más comprensible que un texto plano.
-Desventajas nuestras respecto al diálogo directo
-- En el diálogo generalmente se cuentan las experiencias con más detalles.
-- Al trabajar con un inicio de sesión podemos ocultar personas confiables y conocidas.
-- Para aquellas personas que no son amigas de la tecnología, conversar con otras personas siempre será la mejor opción.
+* Ventajas nuestras respecto al diálogo directo
+    - No siempre es fácil encontrar un conocido que haya visitado los mismos lugares que uno desea visitar. En el sitio web basta con buscar el lugar a visitar y mirar las experiencias.
+    - Si la persona que viajó no posee fotos en el momento, deja todo a la imaginación del interesado y muchas veces esto es contraproducente porque al conocer realmente el lugar se pueden llevar varias sorpresas. Mientras que en el Sitio Web las imágenes estarán incluidas en los itinerarios.
+    - El diálogo acompañado con gestos y expresiones normalmente es más comprensible que un texto plano.
+* Desventajas nuestras respecto al diálogo directo
+    - En el diálogo generalmente se cuentan las experiencias con más detalles.
+    - Al trabajar con un inicio de sesión podemos ocultar personas confiables y conocidas.
+    - Para aquellas personas que no son amigas de la tecnología, conversar con otras personas siempre será la mejor opción.
 
 **Identificación de usuarios**
 Clases de usuarios
