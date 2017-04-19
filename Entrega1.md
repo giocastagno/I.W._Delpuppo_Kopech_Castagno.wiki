@@ -21,13 +21,13 @@ Sin embargo, se pueden buscar buenas experiencias fuera de internet, donde nos e
 
 Foros Online (tripadvisor.com, viajeros.com, lavueltaalmundo.net)
 * Ventajas nuestras respecto a foros online
-- No cuentan con un diseño que permita visualizar de manera más específica los itinerarios.
-- No se centran en la provincia de Santa Fe, por lo tanto la cultura y los gustos son más variados.
-- Existen muy pocas implementaciones que permitan calificar los viajes.
+    - No cuentan con un diseño que permita visualizar de manera más específica los itinerarios.
+    - No se centran en la provincia de Santa Fe, por lo tanto la cultura y los gustos son más variados.
+    - Existen muy pocas implementaciones que permitan calificar los viajes.
 * Desventajas nuestras respecto a foros online
-- Estos foros poseen más reconocimiento en el mercado que nosotros.
-- Poseen mayor experiencia en el desarrollo web.
-- Está pensado para personas residentes de la provincia de Santa Fe, si otra persona ajena a la misma desea acceder, no podrá hacerlo.
+    - Estos foros poseen más reconocimiento en el mercado que nosotros.
+    - Poseen mayor experiencia en el desarrollo web.
+    - Está pensado para personas residentes de la provincia de Santa Fe, si otra persona ajena a la misma desea acceder, no podrá hacerlo.
 
 1. tripadvisor.com
 Es un sitio web internacional que proporciona reseñas de contenido relacionado con viajes. La mayor parte del contenido es generado por los usuarios. Su forma de financiamiento es la publicidad. Existe desde el año 2000 y por lo tanto posee experiencia en el tema.
@@ -38,15 +38,16 @@ Es un foro centrado en Iberoamérica, pero que también posee reseñas de otras 
 1. lavueltaalmundo.net
 Es un sitio compuesto por escritores, viajeros, expertos en Marketing y fundadores de la ONG BPM. En este sitio también se comparten experiencias de viaje, pero está más centrada en venta de libros sobre proyectos para financiar viajes, sobre todo basados en experiencias personales.
 
-Agencias de Turismo
+*Agencias de Turismo
+
 Ventajas nuestras respecto a agencias de turismo
-- Los usuarios son imparciales al opinar sobre viajes, mientras que las agencias de turismo solo intentar comerciar.
-- El usuario no necesita moverse de su casa para conseguir un buen itinerario.
-- Las agencias de turismo usualmente ofrecen packs a los clientes sin dejar demasiada libertad de elección.
+    - Los usuarios son imparciales al opinar sobre viajes, mientras que las agencias de turismo solo intentar comerciar.
+    - El usuario no necesita moverse de su casa para conseguir un buen itinerario.
+    - Las agencias de turismo usualmente ofrecen packs a los clientes sin dejar demasiada libertad de elección.
 Desventajas nuestras respecto a agencias de turismo
-- Las agencias otorgan cierto grado de respaldo ante fallas en el viaje.
-- La contratación de un viaje deberá hacerse solo con la agencia de viaje, mientras que la página web solo provee ideas, pero es posible que la contratación deba realizarse en varios pasos (transporte, tours, hoteles, etc.).
-- Muchas de las agencias cuentan con un guía turístico.
+    - Las agencias otorgan cierto grado de respaldo ante fallas en el viaje.
+    - La contratación de un viaje deberá hacerse solo con la agencia de viaje, mientras que la página web solo provee ideas, pero es posible que la contratación deba realizarse en varios pasos (transporte, tours, hoteles, etc.).
+    - Muchas de las agencias cuentan con un guía turístico.
 
 Revistas
 Ventajas nuestras respecto a revistas
