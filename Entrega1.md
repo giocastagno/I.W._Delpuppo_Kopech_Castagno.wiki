@@ -20,11 +20,11 @@ Como competencia directa online podemos mencionar sitios como tripadvisor.com, v
 Sin embargo, se pueden buscar buenas experiencias fuera de internet, donde nos encontramos con todas las agencias de turismo de la provincia, como así también consultar revistas turísticas y publicidades. Otra alternativa offline, y una de las más relevantes es el diálogo directo entre las personas.
 
 • Foros Online (tripadvisor.com, viajeros.com, lavueltaalmundo.net)
-• Ventajas nuestras respecto a foros online
+* Ventajas nuestras respecto a foros online
 - No cuentan con un diseño que permita visualizar de manera más específica los itinerarios.
 - No se centran en la provincia de Santa Fe, por lo tanto la cultura y los gustos son más variados.
 - Existen muy pocas implementaciones que permitan calificar los viajes.
-• Desventajas nuestras respecto a foros online
+* Desventajas nuestras respecto a foros online
 - Estos foros poseen más reconocimiento en el mercado que nosotros.
 - Poseen mayor experiencia en el desarrollo web.
 - Está pensado para personas residentes de la provincia de Santa Fe, si otra persona ajena a la misma desea acceder, no podrá hacerlo.
