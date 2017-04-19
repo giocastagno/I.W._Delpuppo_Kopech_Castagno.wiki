@@ -69,17 +69,16 @@ Diálogo entre personas
     - Para aquellas personas que no son amigas de la tecnología, conversar con otras personas siempre será la mejor opción.
 
 **Identificación de usuarios**
-Clases de usuarios
-     - Personas que acceden a comentar sus experiencias de viajes.
-     - Personas que acceden a calificar viajes.
-     - Personas interesadas en viajar, pero que no publican ni califican.
-     - Agencias de viajes interesadas en armar mejores alternativas de tours.
-     - Personas de otros sitios interesadas en nuestro proyecto.
+* Clases de usuarios
+    - Personas que acceden a comentar sus experiencias de viajes.
+    - Personas interesadas en viajar, pero que no publican ni califican.
+    - Agencias de viajes interesadas en armar mejores alternativas de tours.
+    - Personas de otros sitios interesadas en nuestro proyecto.
 
-Perfiles de usuarios
-* Luciana Torreano. Edad: 30 años. Ingeniera en Informática. Accede a la página a publicar sus experiencias de viajes a través de su computadora portátil. Hobbies: leer, viajar y mirar series de televisión.
-* Marcos Yossen. Edad: 54 años. Profesor de Historia. Accede a la página en busca de itinerarios de interés para sus futuros viajes a través de su computadora de escritorio. Hobbies: conocer lugares con gran valor histórico, caminar.
-* Martín Tarameli.  Edad: 26 años. Desarrollador Web. Accede a la página en busca de nuevas ideas a través de su computadora portátil. Hobbies: jugar WoW.
+* Perfiles de usuarios
+    * Luciana Torreano. Edad: 30 años. Ingeniera en Informática. Accede a la página a publicar sus experiencias de viajes a través de su computadora portátil. Hobbies: leer, viajar y mirar series de televisión.
+    * Marcos Yossen. Edad: 54 años. Profesor de Historia. Accede a la página en busca de itinerarios de interés para sus futuros viajes a través de su computadora de escritorio. Hobbies: conocer lugares con gran valor histórico, caminar.
+    * Martín Tarameli.  Edad: 26 años. Desarrollador Web. Accede a la página en busca de nuevas ideas a través de su computadora portátil. Hobbies: jugar WoW.
 
 **Escenarios de uso** 
 * Realizar una búsqueda por destino: aquellos usuarios que desean consultar algún destino que le interese. Pasos para realizarlo: 
