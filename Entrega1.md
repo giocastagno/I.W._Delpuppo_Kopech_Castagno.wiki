@@ -1,4 +1,5 @@
 **Justificación del Proyecto**
+
 Este proyecto será un sitio orientado al turismo. En el mismo los usuarios de la provincia de Santa Fe podrán compartir sus itinerarios de viaje referidos a sus experiencias. Estos itinerarios tendrán la información de alojamientos, sitios de interés, transportes y demás recomendaciones. Asimismo, se podrán hacer comentarios o preguntas en las publicaciones, y arrojar un puntaje en caso de conocer o seguir el itinerario.
 Esperamos que los usuarios en base a experiencias de otras personas puedan elegir las mejores alternativas de viaje sin tener que dirigirse a agencias u otras entidades de viaje.
 
@@ -15,6 +16,7 @@ Desventajas
 * Existen otros sitios que, si bien no hacen exactamente lo mismo, generan competencia.
 
 **Análisis competitivo**
+
 En este rubro existe mucha competencia debido a que la sociedad disfruta del turismo. Esto hace que varios emprendedores o empresarios se interesen por el mismo.
 Como competencia directa online podemos mencionar sitios como tripadvisor.com, viajeros.com, lavueltaalmundo.net, entre otros. 
 Sin embargo, se pueden buscar buenas experiencias fuera de internet, donde nos encontramos con todas las agencias de turismo de la provincia, como así también consultar revistas turísticas y publicidades. Otra alternativa offline, y una de las más relevantes es el diálogo directo entre las personas.
