@@ -19,7 +19,7 @@ En este rubro existe mucha competencia debido a que la sociedad disfruta del tur
 Como competencia directa online podemos mencionar sitios como tripadvisor.com, viajeros.com, lavueltaalmundo.net, entre otros. 
 Sin embargo, se pueden buscar buenas experiencias fuera de internet, donde nos encontramos con todas las agencias de turismo de la provincia, como así también consultar revistas turísticas y publicidades. Otra alternativa offline, y una de las más relevantes es el diálogo directo entre las personas.
 
-• Foros Online (tripadvisor.com, viajeros.com, lavueltaalmundo.net)
+Foros Online (tripadvisor.com, viajeros.com, lavueltaalmundo.net)
 * Ventajas nuestras respecto a foros online
 - No cuentan con un diseño que permita visualizar de manera más específica los itinerarios.
 - No se centran en la provincia de Santa Fe, por lo tanto la cultura y los gustos son más variados.
@@ -38,7 +38,7 @@ Es un foro centrado en Iberoamérica, pero que también posee reseñas de otras 
 1. lavueltaalmundo.net
 Es un sitio compuesto por escritores, viajeros, expertos en Marketing y fundadores de la ONG BPM. En este sitio también se comparten experiencias de viaje, pero está más centrada en venta de libros sobre proyectos para financiar viajes, sobre todo basados en experiencias personales.
 
-• Agencias de Turismo
+Agencias de Turismo
 Ventajas nuestras respecto a agencias de turismo
 - Los usuarios son imparciales al opinar sobre viajes, mientras que las agencias de turismo solo intentar comerciar.
 - El usuario no necesita moverse de su casa para conseguir un buen itinerario.
@@ -48,7 +48,7 @@ Desventajas nuestras respecto a agencias de turismo
 - La contratación de un viaje deberá hacerse solo con la agencia de viaje, mientras que la página web solo provee ideas, pero es posible que la contratación deba realizarse en varios pasos (transporte, tours, hoteles, etc.).
 - Muchas de las agencias cuentan con un guía turístico.
 
-• Revistas
+Revistas
 Ventajas nuestras respecto a revistas
 - Las revistas usualmente tienen un costo, a diferencia de nuestro sitio, que es gratuito.
 - Normalmente éstas no ofrecen un itinerario completo, sino ideas sobre lugares turísticos.
@@ -58,7 +58,7 @@ Desventajas nuestras respecto a revistas
 - Para aquellas personas que no son amigas de la tecnología una revista siempre será la mejor opción.
 - Es sencillo llevar la revista al viaje para tenerla como guía, mientras que llevar una computadora portátil para poder acceder al sitio se torna complicado y peligroso.
 
-• Diálogo entre personas
+Diálogo entre personas
 Ventajas nuestras respecto al diálogo directo
 - No siempre es fácil encontrar un conocido que haya visitado los mismos lugares que uno desea visitar. En el sitio web basta con buscar el lugar a visitar y mirar las experiencias.
 - Si la persona que viajó no posee fotos en el momento, deja todo a la imaginación del interesado y muchas veces esto es contraproducente porque al conocer realmente el lugar se pueden llevar varias sorpresas. Mientras que en el Sitio Web las imágenes estarán incluidas en los itinerarios.
