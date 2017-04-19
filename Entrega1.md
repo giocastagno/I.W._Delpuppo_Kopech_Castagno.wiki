@@ -116,4 +116,5 @@ Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0). Lo 
 - Non-commercial: obliga a que la obra no se utilice con fines comerciales.
 - No-derivatives: no permite que se modifique el material.
 En cuanto a los derechos del software debemos mencionar que los dueños seremos nosotros los desarrolladores. Si bien el contenido publicado en la página provendrá mayoritariamente de los usuarios, los derechos respecto a ese contenido serán nuestros. Por lo tanto podremos disponer y administrar todas las publicaciones.
-Con respecto a la licencia de código, usaremos la licencia MIT de código abierto la cual otorga permisos para usar, copiar, modificar, fusionar, publicar, sublicenciar, distribuir y vender copias del software.
+
+**MIT** Con respecto a la licencia de código, usaremos la licencia MIT de código abierto la cual otorga permisos para usar, copiar, modificar, fusionar, publicar, sublicenciar, distribuir y vender copias del software.
