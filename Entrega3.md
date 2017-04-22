@@ -1,3 +1,6 @@
+**Modelo de datos**
+
+
 **Flujo de estados**
 El contenido de nuestro sitio web consiste en los itinerarios cargados por los usuarios. Los mismos pueden estar en estado publicado una vez que el usuario los completa y los hace públicos. En caso de que el usuario los guarde para terminarlos en otro momento, los itinerarios pueden permanecer en borrador temporalmente, sin ser vistos públicamente. Si ya no se desea que este disponible en la web, se los elimina lógicamente pasando al estado "eliminado logico".
 
