@@ -33,6 +33,7 @@ Es un foro centrado en Iberoamérica, pero que también posee reseñas de otras 
 Es un sitio compuesto por escritores, viajeros, expertos en Marketing y fundadores de la ONG BPM. En este sitio también se comparten experiencias de viaje, pero está más centrada en venta de libros sobre proyectos para financiar viajes, sobre todo basados en experiencias personales.
 
 * Ventajas nuestras respecto a foros online
+
      TRIP ADVISOR
     - No ofrecen información sobre itinerarios de otros viajeros.
     - Está más orientado a la reserva de vuelos y hoteles.
@@ -49,6 +50,7 @@ Es un sitio compuesto por escritores, viajeros, expertos en Marketing y fundador
     - Muestra mucha informacion junta y resulta confuso.
 
 * Desventajas nuestras respecto a foros online
+
     TRIP ADVISOR
     - Es notablemente menos conocido.
     - Tiene mucha menos variedad de informacion en cuanto a los distintos lugares a visitar, asi como también alojamientos.
