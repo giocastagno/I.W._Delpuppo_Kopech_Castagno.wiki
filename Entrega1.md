@@ -23,10 +23,30 @@ Sin embargo, se pueden buscar buenas experiencias fuera de internet, donde nos e
 
 Foros Online (tripadvisor.com, viajeros.com, lavueltaalmundo.net)
 * Ventajas nuestras respecto a foros online
-    - No cuentan con un diseño que permita visualizar de manera más específica los itinerarios.
+     TRIP ADVISOR
+    - No ofrecen información sobre itinerarios de otros viajeros.
+    - Está más orientado a la reserva de vuelos y hoteles.
+    - Hay información sobre atracciones principales pero no se puede ver fácilmente comentarios de la gente sobre las mismas.
+
+    VIAJEROS.COM
+    - Si bien muestra itinerarios de viajeros, los mismos no son detallados sino más bien reflexiones sobre las experiencias vividas. 
+    - No permite calificar los itinerarios, sino sólo poner "Me gusta".
     - No se centran en la provincia de Santa Fe, por lo tanto la cultura y los gustos son más variados.
-    - Existen muy pocas implementaciones que permitan calificar los viajes.
+
+    LA VUELTA AL MUNDO
+    - No cuentan con un diseño que permita visualizar de manera más específica los itinerarios.
+    - Es difícil detectar la orientación del sitio a simple vista.
+    - Muestra mucha informacion junta y resulta confuso.
+
 * Desventajas nuestras respecto a foros online
+    TRIP ADVISOR
+
+    VIAJEROS.COM
+    - Permite iniciar sesión mediante Facebook en caso de querer ingresar un itinerario, lo cual es más rápido que crear usuario y contraseña como en nuestro sitio.
+    - Posee más reconocimiento en el mercado que nosotros.
+    - Es independiente el lugar de residencia, cualquier persona puede acceder al sitio. 
+
+    LA VUELTA AL MUNDO
     - Estos foros poseen más reconocimiento en el mercado que nosotros.
     - Poseen mayor experiencia en el desarrollo web.
     - Está pensado para personas residentes de la provincia de Santa Fe, si otra persona ajena a la misma desea acceder, no podrá hacerlo.
